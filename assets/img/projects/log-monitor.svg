@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900"><rect width="1440" height="900" fill="#161512"/><circle cx="1260" cy="150" r="190" fill="#2a2622" opacity=".55"/><circle cx="170" cy="800" r="230" fill="#2a2622" opacity=".45"/><path d="M210 170 l14 34 34 14 -34 14 -14 34 -14 -34 -34 -14 34 -14z" fill="#161512"/><path d="M1280 720 l10 24 24 10 -24 10 -10 24 -10 -24 -24 -10 24 -10z" fill="#f23e0b"/><circle cx="1150" cy="790" r="10" fill="#161512"/><circle cx="330" cy="120" r="8" fill="#f23e0b"/><ellipse cx="720" cy="800" rx="420" ry="34" fill="#161512" opacity=".12"/>
+<rect x="180" y="200" width="620" height="500" rx="24" fill="#24211e" stroke="#fbf3e9" stroke-width="5"/>
+<rect x="220" y="250" width="420" height="20" rx="10" fill="#1f7a74"/><rect x="220" y="300" width="360" height="20" rx="10" fill="#1f7a74"/><rect x="220" y="350" width="470" height="20" rx="10" fill="#1f7a74"/><rect x="220" y="400" width="300" height="20" rx="10" fill="#f23e0b"/><rect x="220" y="450" width="400" height="20" rx="10" fill="#1f7a74"/><rect x="220" y="500" width="350" height="20" rx="10" fill="#1f7a74"/><rect x="220" y="550" width="440" height="20" rx="10" fill="#1f7a74"/><rect x="220" y="600" width="320" height="20" rx="10" fill="#1f7a74"/><rect x="220" y="650" width="380" height="20" rx="10" fill="#1f7a74"/>
+<circle cx="560" cy="410" r="30" fill="none" stroke="#f23e0b" stroke-width="8"/><path d="M590 395 l60 -50" stroke="#f23e0b" stroke-width="8"/>
+<circle cx="1050" cy="450" r="230" fill="#1f3a3a" stroke="#fbf3e9" stroke-width="5"/>
+<circle cx="1050" cy="450" r="160" fill="none" stroke="#1f7a74" stroke-width="4"/><circle cx="1050" cy="450" r="90" fill="none" stroke="#1f7a74" stroke-width="4"/>
+<path d="M1050 450 L1050 220 A230 230 0 0 1 1250 340 Z" fill="#1f7a74" opacity=".45"/>
+<path d="M820 450 h460 M1050 220 v460" stroke="#1f7a74" stroke-width="3"/>
+<circle cx="990" cy="400" r="12" fill="#1f7a74"/><circle cx="1010" cy="420" r="12" fill="#1f7a74"/><circle cx="1100" cy="520" r="12" fill="#1f7a74"/><circle cx="1080" cy="500" r="12" fill="#1f7a74"/><circle cx="1000" cy="520" r="12" fill="#1f7a74"/><circle cx="1110" cy="380" r="12" fill="#1f7a74"/>
+<circle cx="1170" cy="300" r="20" fill="#f23e0b" stroke="#fbf3e9" stroke-width="5"/>
+<path d="M1180 250 l10 -40 M1215 280 l30 -26" stroke="#f23e0b" stroke-width="6" stroke-linecap="round"/>
+</svg>
