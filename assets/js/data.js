@@ -112,22 +112,6 @@ const professionalProjects = [
     ],
     tech: ["C#", "ASP.NET Web API", "Angular"],
   },
-  {
-    title: "POS Restaurant",
-    label: "Point of sale",
-    org: "Computer Ease Limited",
-    role: "Developer",
-    period: "Nov 2020 – Feb 2021",
-    url: "pos.restaurant",
-    image: "assets/img/projects/pos.svg",
-    summary:
-      "A restaurant point-of-sale desktop app. I developed core modules for menus, orders, payments and table reservations.",
-    details: [
-      "Developed core modules under the guidance of a senior developer.",
-      "Modules: User, Menu, Order and Payment Management, Table Reservation and Reports.",
-    ],
-    tech: ["C#", "WPF", "ASP.NET Core Web API", "Entity Framework"],
-  },
 ];
 
 /* --------------------------------------------------------------------------
